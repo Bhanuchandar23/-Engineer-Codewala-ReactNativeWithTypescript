@@ -1,2 +1,2 @@
-# -Engineer-Codewala-ReactNativeWithTypescript
-Learn react-native with typescript and Implemented important concepts
+# Engineer-Codewala-ReactNativeWithTypescript
+Learn react-native with Typescript and Implemented important concepts
